@@ -2,7 +2,7 @@
 title: "Sister"
 tags: []
 created: 2026-11-28T22:42:54.320Z
-updated: 2026-11-28T22:45:28.665Z
+updated: 2026-11-28T22:45:33.644Z
 pinned: false
 ---
 
@@ -12,3 +12,4 @@ Suspicions are cominging for me
 I'm holding down under the flood
 
 She wanted 
+She wanted
