@@ -2,7 +2,7 @@
 title: ""
 tags: []
 created: 2026-12-04T21:38:07.102Z
-updated: 2026-12-04T22:03:02.624Z
+updated: 2026-12-04T22:09:24.729Z
 pinned: false
 ---
 
@@ -22,6 +22,10 @@ The meaning of life Delivered in short bursts
 Flies like an arrow can be never reversed
 
 
+It get better it gets worse
 You gotta trudge through the Misery first
+
+
+
 We lash out when the circuit is short
 Thirst 
