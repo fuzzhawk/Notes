@@ -2,7 +2,7 @@
 title: ""
 tags: []
 created: 2026-12-04T21:38:07.102Z
-updated: 2026-12-04T21:58:11.526Z
+updated: 2026-12-04T22:01:06.887Z
 pinned: false
 ---
 
@@ -20,8 +20,8 @@ Been face down breathing in dirt
 We only got a little time on this earth 
 The meaning of life Delivered in short bursts
 
-
-Misery first
+You gotta trudge through the Misery first
 
 
 We lash out when the circuit is short
+Thirst 
