@@ -1,7 +1,8 @@
 ---
 title: "Banger 100 bpm"
 tags: []
-updated: 2026-10-31T23:34:08.000Z
+created: 2026-10-31T23:34:08.000Z
+updated: 2026-12-04T19:49:47.437Z
 pinned: false
 ---
 
@@ -10,6 +11,7 @@ dominoes dropped i was thinking out of the box
 Trying to keep it locked
 But instead I let it all in
 Pull to focus the photo before the lights go dim
+
 
 Slaughtering mics since prodigy fat of the land
 Trebuchet to your catapult catch a shadowban
