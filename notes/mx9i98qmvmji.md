@@ -2,7 +2,7 @@
 title: ""
 tags: []
 created: 2026-12-04T21:38:07.102Z
-updated: 2026-12-04T22:27:19.004Z
+updated: 2026-12-04T22:53:00.837Z
 pinned: false
 ---
 
@@ -26,7 +26,6 @@ You gotta trudge through the Misery first
 One drop never enough to quench Thirst
 
 
-Coaching dreams in a amze like lab rat
-
+Chasing dreams in a a maze like lab rat
 We lash out when the circuit is short
 Thirst 
