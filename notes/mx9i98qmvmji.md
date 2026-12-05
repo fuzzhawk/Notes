@@ -2,7 +2,7 @@
 title: ""
 tags: []
 created: 2026-12-04T21:38:07.102Z
-updated: 2026-12-04T22:53:00.837Z
+updated: 2026-12-04T22:55:07.623Z
 pinned: false
 ---
 
@@ -24,8 +24,5 @@ It get better it gets worse
 
 You gotta trudge through the Misery first
 One drop never enough to quench Thirst
-
-
 Chasing dreams in a a maze like lab rat
 We lash out when the circuit is short
-Thirst 
