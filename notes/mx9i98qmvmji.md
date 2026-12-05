@@ -2,7 +2,7 @@
 title: ""
 tags: []
 created: 2026-12-04T21:38:07.102Z
-updated: 2026-12-05T00:42:34.700Z
+updated: 2026-12-05T02:11:58.327Z
 pinned: false
 ---
 
@@ -26,6 +26,8 @@ You gotta trudge through the Misery first
 One drop never enough to quench Thirst
 Chasing dreams in a a maze like lab rat
 We lash out when the circuit is short
+
+Crash and burn and a shower of sparks hits the curb
 
 
 
