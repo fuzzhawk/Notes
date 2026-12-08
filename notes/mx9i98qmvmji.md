@@ -2,7 +2,7 @@
 title: ""
 tags: []
 created: 2026-12-04T21:38:07.102Z
-updated: 2026-12-05T02:11:58.327Z
+updated: 2026-12-05T02:19:09.272Z
 pinned: false
 ---
 
@@ -28,6 +28,9 @@ Chasing dreams in a a maze like lab rat
 We lash out when the circuit is short
 
 Crash and burn and a shower of sparks hits the curb
+Internal damage and the pain is referred
+Making deals in the shadows trying to lift the curse 
+Nobody really gets what they deserve
 
 
 
