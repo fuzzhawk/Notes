@@ -2,7 +2,7 @@
 title: "Canada council grant outline and ideas"
 tags: []
 created: 2026-12-10T23:05:16.336Z
-updated: 2026-12-11T00:33:38.588Z
+updated: 2026-12-11T00:33:42.990Z
 pinned: false
 ---
 
@@ -29,4 +29,4 @@ In 2025 and 2026 the band developed 2 proformances.  The first show, the band's 
 
 In October of 2026 the band performed at the yukon arts centre with whitehorse based groups major funk and the problematic orchestra. This performance featured original music by morningcloak featuring the problematic orchestra and yukon based indigenous singer and songwriter bria rose.  The orchestral arrangements for the orchestra were written by Nic Hyatt and Charles hegsted.
 
-Influences: the band draws upon the sounds of 90s trip hop, with bands such as massive attack, portishead, tricky and the cinematic orchestra as major influences, as well as the experimental electronic sounds of labels like ninja tune and mo wax. Morningcloaks sound is deep, cinematic and poetic, with driving lofi drum grooves and layered synth and string arrangements floating above. Charles's lyrics are introspective, exploring occult themes
+Influences: the band draws upon the sounds of 90s trip hop, with bands such as massive attack, portishead, tricky and the cinematic orchestra as major influences, as well as the experimental electronic sounds of labels like ninja tune and mo wax. Morningcloaks sound is deep, cinematic and poetic, with driving lofi drum grooves and layered synth and string arrangements floating above. Charles's lyrics are introspective, exploring occult themes, as well as 
