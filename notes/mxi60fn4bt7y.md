@@ -2,7 +2,7 @@
 title: "Canada council grant outline and ideas"
 tags: []
 created: 2026-12-10T23:05:16.336Z
-updated: 2026-12-11T00:07:33.344Z
+updated: 2026-12-11T00:09:56.613Z
 pinned: false
 ---
 
@@ -25,4 +25,4 @@ We will also work with yukon based visual artists Katherine leblanc and annie jh
 
 History:  in 2016 Charles received an advanced artist award to work with yukon based producer and multi instrumentalist jordy walker to begin developing a library of sound design elements for music.  Since then he has continued to add to this library, recording and processing sounds from a wide variety of sources, including musical instruments, digital and analog synthesized sounds, field recordings and other experimental sound sources.  The library, 10 years later, now contains hundreds of thousands of original sounds. Through the many years of developing this library, combining and processing the sounds in a variety of ways in his home studio, Charles Now has a rich base to draw upon for the mornincloak project.  These sounds are crucial to the band's sound and provide an anchor point to many of their compositions. 
 
-In 2026 the band developed 2 proformances.  The first show, the band's debut, was a performance at the 2026 available light film festival.
+In 2025 and 2026 the band developed 2 proformances.  The first show, the band's debut, was a performance at the 2026 available light film festival. 
