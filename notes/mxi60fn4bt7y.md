@@ -2,7 +2,7 @@
 title: "Canada council grant outline and ideas"
 tags: []
 created: 2026-12-10T23:05:16.336Z
-updated: 2026-12-11T00:09:56.613Z
+updated: 2026-12-11T00:14:42.531Z
 pinned: false
 ---
 
@@ -13,7 +13,7 @@ The four members of the band: Charles, Tara, Nic and Cain will gather to write, 
 
 We will work with additional musicians such as vocaliststs, orchestral players including  string, brass and woodwind players to develop and record parts for the songs, and additional producers such as Greg to assist with the mixing and other production elements and developing guitar parts. 
 
-We will also work with local artists and videographers to develop visual material that will be used in printed zines, album covers, posters and other promotional material, merchandise, live performance projections, music videos and social media clips.
+We will also work with local artists and videographers to develop visual material that will be used in printed zines, album covers, posters and other promotional material, merchandise, live performance projections, music videos and social media clips. 
 
 The goal is to build a body of work for morningcloak to present to a local, national and international audience. The work will be adaptable, scaling from intimate small venue performances, large scale ensemble productions ( such as our 2026 arts centre show with the problematic orchestra ) or a stripped down touring band that will feature solo performances or hired musicians to facilitate efficient and financially accessible venues around the world.  
 
@@ -25,4 +25,7 @@ We will also work with yukon based visual artists Katherine leblanc and annie jh
 
 History:  in 2016 Charles received an advanced artist award to work with yukon based producer and multi instrumentalist jordy walker to begin developing a library of sound design elements for music.  Since then he has continued to add to this library, recording and processing sounds from a wide variety of sources, including musical instruments, digital and analog synthesized sounds, field recordings and other experimental sound sources.  The library, 10 years later, now contains hundreds of thousands of original sounds. Through the many years of developing this library, combining and processing the sounds in a variety of ways in his home studio, Charles Now has a rich base to draw upon for the mornincloak project.  These sounds are crucial to the band's sound and provide an anchor point to many of their compositions. 
 
-In 2025 and 2026 the band developed 2 proformances.  The first show, the band's debut, was a performance at the 2026 available light film festival. 
+In 2025 and 2026 the band developed 2 proformances.  The first show, the band's debut, was a performance at the feb 2026 available light film festival. This show at the yukon theater in whitehorse combined the groups original music with projections created by Charles. 
+
+In October of 2026 the band performed at the yukon arts centre with whitehorse based groups major funk and the problematic orchestra. This performance featured original music by morningcloak featuring the problematic orchestra and yukon based indigenous singer and songwriter bria rose.  The orchestral arrangements for the orchestra were written by Nic Hyatt and Charles hegsted.
+
