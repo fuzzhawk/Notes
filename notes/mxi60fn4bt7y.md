@@ -2,7 +2,7 @@
 title: "Canada council grant outline and ideas"
 tags: []
 created: 2026-12-10T23:05:16.336Z
-updated: 2026-12-11T00:42:25.977Z
+updated: 2026-12-11T00:45:42.756Z
 pinned: false
 ---
 
@@ -28,5 +28,5 @@ In 2025 and 2026 the band developed 2 proformances.  The first show, the band's 
 
 In October of 2026 the band performed at the yukon arts centre with whitehorse based groups major funk and the problematic orchestra. This performance featured original music by morningcloak featuring the problematic orchestra and yukon based indigenous singer and songwriter bria rose.  The orchestral arrangements for the orchestra were written by Nic Hyatt and Charles hegsted.
 
-Influences: the band draws upon the sounds of 90s trip hop, with bands such as massive attack, portishead, tricky and the cinematic orchestra as major influences, as well as the experimental electronic sounds of labels like ninja tune and mo wax. Morningcloaks sound is deep, cinematic and poetic, with driving lofi drum grooves ane basslines and layered synth and string arrangements floating above. Woven into the live instument areangments are Charles's original sound design elements as well as processed recordings Charles's lyrics are introspective, exploring occult themes as well as personal growth, grief and what it means to be human in an age where technology and survelance culture mediates our daily movements. The band will also work with yukon based songwriters and vocalists bria rose, calla kinglet, and hendrika to write additional lyrics and vocal arrangements. 
+Influences: the band draws upon the sounds of 90s trip hop, with bands such as massive attack, portishead, tricky and the cinematic orchestra as major influences, as well as the experimental electronic sounds of labels like ninja tune and mo wax. Morningcloaks sound is deep, cinematic and poetic, with driving lofi drum grooves ane basslines and layered synth and string arrangements floating above. Woven into the live instument areangments are Charles's original sound design elements as well as processed recordings created in the songwriting process with the band such as drum loops, synthesizer layers , field recordings and other textural sounsscape elements.  Charles's lyrics are introspective, exploring occult themes as well as personal growth, grief and what it means to be human in an age where technology and survelance culture mediates our daily movements. The band will also work with yukon based songwriters and vocalists bria rose, calla kinglet, and hendrika to write additional lyrics and vocal arrangements. 
 
