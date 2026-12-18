@@ -2,10 +2,23 @@
 title: "Glacial"
 tags: []
 created: 2026-12-13T17:00:59.959Z
-updated: 2026-12-13T17:01:49.918Z
+updated: 2026-12-18T08:18:24.345Z
 pinned: false
 ---
 
 Glacial gentlemen 
 Chasing the sentiment
 Benjamin resonant
+Hegemony sentient
+
+The  squeaky wheel gets the grease
+The freaky feel fits the priest
+Who breathes the sleaze
+Busy bees must believe 
+
+Head first into bricks
+Blood vessel burst from the mix
+The inverse of the curse
+The gape and the girth
+
+
