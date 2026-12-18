@@ -2,7 +2,7 @@
 title: "Zuko 1"
 tags: []
 created: 2026-12-18T09:17:04.489Z
-updated: 2026-12-18T09:44:46.320Z
+updated: 2026-12-18T20:05:09.190Z
 pinned: false
 ---
 
@@ -31,5 +31,7 @@ Rewarded handsomely
 Headhunted 
 Blowing the budget
 In a world where speaking candid is punished
-
-
+ ---
+Storm the firmament 
+Dive like a cormorant 
+Murmuration 
