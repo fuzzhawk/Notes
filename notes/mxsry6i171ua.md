@@ -2,7 +2,7 @@
 title: "Zuko 1"
 tags: []
 created: 2026-12-18T09:17:04.489Z
-updated: 2026-12-18T20:05:09.190Z
+updated: 2026-12-18T20:32:56.170Z
 pinned: false
 ---
 
@@ -35,3 +35,11 @@ In a world where speaking candid is punished
 Storm the firmament 
 Dive like a cormorant 
 Murmuration 
+
+
+
+---
+
+The fatal paradox
+In concentric circles
+
