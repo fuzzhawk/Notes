@@ -2,7 +2,7 @@
 title: "Glacial"
 tags: []
 created: 2026-12-13T17:00:59.959Z
-updated: 2026-12-18T08:18:24.345Z
+updated: 2026-12-19T03:08:02.460Z
 pinned: false
 ---
 
@@ -21,4 +21,7 @@ Blood vessel burst from the mix
 The inverse of the curse
 The gape and the girth
 
+---
+Yo you don't even know
+Glacier boys in the set shut the front door
 
