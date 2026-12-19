@@ -2,7 +2,7 @@
 title: "Glacial"
 tags: []
 created: 2026-12-13T17:00:59.959Z
-updated: 2026-12-19T03:08:02.460Z
+updated: 2026-12-19T05:50:22.816Z
 pinned: false
 ---
 
@@ -25,3 +25,5 @@ The gape and the girth
 Yo you don't even know
 Glacier boys in the set shut the front door
 
+Glacier boys motherfucker
+Crack it open like pasd the oyster shucker
