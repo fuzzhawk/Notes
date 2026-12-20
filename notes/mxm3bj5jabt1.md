@@ -2,7 +2,7 @@
 title: "Glacial"
 tags: []
 created: 2026-12-13T17:00:59.959Z
-updated: 2026-12-19T09:23:49.428Z
+updated: 2026-12-20T04:44:34.195Z
 pinned: false
 ---
 
@@ -33,7 +33,8 @@ Dead end of the verse
 
 Sung:
 Cause we phoning it in
-Nobody voted for sin
+
+
 Man the moment has passed 
 And the die has been cast
 
