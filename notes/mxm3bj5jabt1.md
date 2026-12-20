@@ -2,7 +2,7 @@
 title: "Glacial"
 tags: []
 created: 2026-12-13T17:00:59.959Z
-updated: 2026-12-19T06:50:48.361Z
+updated: 2026-12-19T09:23:49.428Z
 pinned: false
 ---
 
@@ -58,4 +58,4 @@ Yo you don't even know
 Glacier boys in the set shut the front door
 
 Glacier boys motherfucker
-Crack it open like pasd the oyster shucker
+Crack it open like past the oyster shucker
