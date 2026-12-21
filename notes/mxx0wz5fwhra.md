@@ -2,7 +2,7 @@
 title: "Sci fi short film ideas"
 tags: []
 created: 2026-12-21T08:39:09.555Z
-updated: 2026-12-21T08:49:15.520Z
+updated: 2026-12-21T09:03:14.500Z
 pinned: false
 ---
 
@@ -24,5 +24,17 @@ Characters from different levels.
 Rooftop + deep level character collaboration 
 
 One character goes up, the other down
+
+City scale revealed at end, "on a turtles back"
+
+Fear of heights / fear of darkness.  
+
+Characters almost meet on their journeys up and down but miss each other
+
+Something is released from the depths and Flys up to meet a perfect moment 
+"A butterly flies out of the sewer and escapes the attack of a giant flying machine."
+
+Massive heavy flying thing "lead zepplin"
+
 
 
