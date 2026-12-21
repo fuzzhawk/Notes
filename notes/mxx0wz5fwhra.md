@@ -2,7 +2,7 @@
 title: "Sci fi short film ideas"
 tags: []
 created: 2026-12-21T08:39:09.555Z
-updated: 2026-12-21T08:44:06.334Z
+updated: 2026-12-21T08:49:15.520Z
 pinned: false
 ---
 
@@ -22,4 +22,7 @@ Start small, a game of dice
 Characters from different levels. 
 
 Rooftop + deep level character collaboration 
+
+One character goes up, the other down
+
 
