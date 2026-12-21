@@ -2,9 +2,21 @@
 title: "Short film story tips from gemini"
 tags: []
 created: 2026-12-21T08:47:21.338Z
-updated: 2026-12-21T08:48:38.745Z
+updated: 2026-12-21T09:14:26.171Z
 pinned: false
 ---
+
+
+
+Inanna / Ishtar (Sumerian and Akkadian Mythology)
+
+• The descent: In the Sumerian poem covered in the Wikipedia Descent of Inanna article, Inanna passes through seven gates to visit her sister Ereshkigal, losing one garment or divine power at each gate until she is struck dead.
+
+• The revival: The god Enki creates two beings (kurgarra and galatur) who soothe Ereshkigal and revive Inanna with the food and water of life.
+
+• The price of ascent: Underworld demons (galla) escort Inanna back up and demand a replacement soul, eventually claiming her husband Dumuzi for half of each year while his sister Geshtinanna takes the other half.
+
+
 
 
 AI Overview
