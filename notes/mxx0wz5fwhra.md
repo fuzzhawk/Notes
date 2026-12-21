@@ -2,7 +2,7 @@
 title: "Sci fi short film ideas"
 tags: []
 created: 2026-12-21T08:39:09.555Z
-updated: 2026-12-21T09:03:14.500Z
+updated: 2026-12-21T09:15:02.650Z
 pinned: false
 ---
 
@@ -36,5 +36,6 @@ Something is released from the depths and Flys up to meet a perfect moment
 
 Massive heavy flying thing "lead zepplin"
 
+Meeting begins on street level. 
 
-
+Main character goes downward, 
