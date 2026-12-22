@@ -2,7 +2,7 @@
 title: "Sci fi short film ideas"
 tags: []
 created: 2026-12-21T08:39:09.555Z
-updated: 2026-12-22T07:52:10.832Z
+updated: 2026-12-22T07:52:31.511Z
 pinned: false
 ---
 
@@ -42,4 +42,4 @@ Main character goes downward, loosing layers as they go ( innana )
 
 2ndary character goes up, in elevator 
 
-
+E
