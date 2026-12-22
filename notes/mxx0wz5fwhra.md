@@ -2,7 +2,7 @@
 title: "Sci fi short film ideas"
 tags: []
 created: 2026-12-21T08:39:09.555Z
-updated: 2026-12-21T09:15:09.534Z
+updated: 2026-12-21T09:15:51.855Z
 pinned: false
 ---
 
@@ -38,4 +38,7 @@ Massive heavy flying thing "lead zepplin"
 
 Meeting begins on street level. 
 
-Main character goes downward, loosing layers as the
+Main character goes downward, loosing layers as they go ( innana )
+
+2ndary character goes up, in elevator 
+
