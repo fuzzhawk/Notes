@@ -2,11 +2,11 @@
 title: "Sample library sorting"
 tags: []
 created: 2026-12-21T06:49:38.232Z
-updated: 2026-12-22T06:57:24.760Z
+updated: 2026-12-22T07:06:17.055Z
 pinned: false
 ---
 
-Let's make an offline app for sorting my giant library of one shots, loops, song parts, and raw material. 
+Let's make an system for sorting my giant library of one shots, loops, song parts, and raw material. 
 
 Category example:
 Drums - electronic/acoustic snares, kicks, hats, cymbals, percussion.
@@ -23,4 +23,9 @@ Detect duplicate files, same wav files may have different names.
 
 I would also like to be able to resample select folders of sounds through my vintage preamp and back into the library.  Lets have a mode that allows for a preview so I can set up the eq on the preamp and then record each sound in a list of folders, re-chop to the original length and save a new re-amped version.
 
-Let's also add a chop feature to chop long files that will contain many one shots.  This chop feature should be able to detect transients with an advanced transient detection tool, and then offset the slice back to the beginning of the sound data so that the rise before the transients are not cut off.  Create the markers and allow for preview before saving slices. 
+Let's also add a chop feature to chop long files that will contain many one shots.  This chop feature should be able to detect transients with an advanced transient detection tool, and then offset the slice back to the beginning of the sound data so that the rise before the transients are not cut off.  Create the markers and allow for preview and hand adjustment of the slice makers before saving slices. 
+
+The analysis program and the organizer/chopper/resampler program should be exe files that run on windows 10. 
+The analysis program should not modify the files in any way, and only look at audio files in the specified directories. Both should run without internet, I will upload the created analysis file by hand once it's created.
+
+Before we build, give me multiple choice questions for anything that is unclear, and give me 10 ideas for how to improve the system and have a comprehensively organized personal sample library.
