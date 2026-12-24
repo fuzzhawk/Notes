@@ -2,7 +2,7 @@
 title: "Zuko 1"
 tags: []
 created: 2026-12-18T09:17:04.489Z
-updated: 2026-12-18T20:54:00.301Z
+updated: 2026-12-24T10:21:24.430Z
 pinned: false
 ---
 
@@ -43,3 +43,6 @@ Murmuration
 The fatal paradox
 In concentric circles
 
+Twisted Biological  anomaly 
+Split between worlds
+In a human shell constructed haphazardly 
